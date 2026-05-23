@@ -1,0 +1,45 @@
+:root {
+  /* Backgrounds — soft sky gradient palette */
+  --bg-deep:          #a8d4ee;
+  --bg-primary:       #c8e3f5;
+  --bg-surface:       #f2f8fd;
+  --bg-elevated:      #ffffff;
+
+  /* Accents — friendly, readable, not neon */
+  --accent-blue:      #2b86c8;
+  --accent-amber:     #e07c40;
+  --accent-green:     #3aaa85;
+
+  /* Text — dark on light for strong contrast */
+  --text-primary:     #18293a;
+  --text-secondary:   #4a6a88;
+  --text-muted:       #7fa8cc;
+
+  /* Glow — softer, warmer */
+  --glow-blue:        rgba(43,134,200,0.2);
+  --glow-amber:       rgba(224,124,64,0.2);
+
+  /* Spacing */
+  --tile-w:           186px;
+  --tile-h:           140px;
+  --grid-gap:         14px;
+  --tile-radius:      16px;
+  --panel-radius:     18px;
+  --card-radius:      12px;
+  --icon-radius:      14px;
+
+  /* Animation durations */
+  --dur-hover:        150ms;
+  --dur-disc-pop:     80ms;
+  --dur-disc-spin:    320ms;
+  --dur-disc-expand:  400ms;
+  --dur-disc-close:   350ms;
+
+  /* Animation easings */
+  --ease-hover:       cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-expand:      cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-close:       cubic-bezier(0.4, 0, 1, 1);
+
+  /* Typography */
+  --font-main:        'Fredoka', 'M PLUS Rounded 1c', 'Nunito', sans-serif;
+}

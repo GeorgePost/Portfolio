@@ -1,0 +1,69 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font-main);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Thin scrollbar for panel body */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(43,134,200,0.25);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(43,134,200,0.45);
+}
+
+/* Idle tile bob keyframe */
+@keyframes tile-bob {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-3px); }
+}
+
+/* Featured tile glow pulse — softer on light bg */
+@keyframes glow-pulse-blue {
+  0%, 100% { box-shadow: 0 0 8px rgba(43,134,200,0.3), 0 4px 18px rgba(28,70,120,0.12); }
+  50%       { box-shadow: 0 0 16px rgba(43,134,200,0.55), 0 4px 18px rgba(28,70,120,0.16); }
+}
+@keyframes glow-pulse-amber {
+  0%, 100% { box-shadow: 0 0 8px rgba(224,124,64,0.3), 0 4px 18px rgba(28,70,120,0.12); }
+  50%       { box-shadow: 0 0 16px rgba(224,124,64,0.55), 0 4px 18px rgba(28,70,120,0.16); }
+}
+
+/* Soft orb drift — used by the background orbs */
+@keyframes orb-drift-1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33%       { transform: translate(18px, -22px) scale(1.03); }
+  66%       { transform: translate(-10px, 12px) scale(0.98); }
+}
+@keyframes orb-drift-2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  40%       { transform: translate(-20px, 15px) scale(1.04); }
+  70%       { transform: translate(12px, -8px) scale(0.97); }
+}
+@keyframes orb-drift-3 {
+  0%, 100% { transform: translate(0, 0); }
+  50%       { transform: translate(8px, 20px); }
+}
